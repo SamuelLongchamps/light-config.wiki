@@ -1,4 +1,3 @@
-## How does it work?
 Annotations allow the implementor of the Configuration interface to retrieve which 
 fields are to be persisted. Using reflection, field names are retrieved and are 
 used as keys in a map, where the value is a decorator class ConfigVariable allows 
